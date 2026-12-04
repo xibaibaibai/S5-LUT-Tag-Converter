@@ -1,0 +1,6 @@
+/.build/
+/.release/
+/Tagged_S5L/
+/S5_LUT_Tag_Converter.exe
+__pycache__/
+*.pyc
