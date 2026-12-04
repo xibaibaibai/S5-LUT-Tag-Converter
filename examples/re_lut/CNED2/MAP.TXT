@@ -1,0 +1,2 @@
+﻿源文件	S5L 文件	基础格调	输出精度
+TXD_RaG_Film.cube	TXD_RaGF.S5L	Cinelike D2 (CNED2)	33³

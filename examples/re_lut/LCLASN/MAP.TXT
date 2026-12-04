@@ -1,0 +1,2 @@
+﻿源文件	S5L 文件	基础格调	输出精度
+TXD_Grainy_Film.cube	TXD_GF.S5L	L.ClassicNeo (LCLASN)	33³

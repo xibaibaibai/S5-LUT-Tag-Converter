@@ -1,0 +1,6 @@
+﻿源文件	S5L 文件	基础格调	输出精度
+FJ_CC.cube	FJ_CC.S5L	V-Log (VLOG)	33³
+gb_Film_retro.cube	GB_FilmR.S5L	V-Log (VLOG)	33³
+gb_Snow_Portrait.cube	GB_SnowP.S5L	V-Log (VLOG)	33³
+HasselbladPortrait_Booz.cube	HASS_Por.S5L	V-Log (VLOG)	33³
+SenGreen_Booz.cube	SenGreen.S5L	V-Log (VLOG)	33³

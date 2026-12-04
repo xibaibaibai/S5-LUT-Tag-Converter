@@ -15,6 +15,11 @@ Windows 工具，将 3D `.cube` LUT 转为 Panasonic LUMIX DC-S5 上 Luminol 使
 
 格调标签只声明 LUT 所需的输入格调，转换过程会重采样颜色网格。请按 LUT 作者提供的输入规格选择格调。
 
+## 示例 LUT
+
+- [`examples/raw_lut`](examples/raw_lut) 里是按基础格调整理的源文件。`.cube` 可用于测试转换，原目录里的 `.vlt` 一并保留。
+- [`examples/re_lut`](examples/re_lut) 里是对应的 33³ `.S5L`。每个格调目录的 `MAP.TXT` 都列出了源 CUBE 和当前的 S5L 文件名。
+
 ## 来源与新增功能
 
 - **S5 助手 2.0.4**。参考其 `app/lut_converter.py` 的批量转换流程，并改编 CUBE 解析、输入检查、输出校验及超范围颜色兼容逻辑。

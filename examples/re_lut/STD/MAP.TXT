@@ -1,0 +1,3 @@
+﻿源文件	S5L 文件	基础格调	输出精度
+TXD_Agfa_LeBox.cube	TXD_Agfa.S5L	标准 (STD)	33³
+TXD_warm_skin.cube	TXD_Warm.S5L	标准 (STD)	33³

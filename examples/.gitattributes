@@ -1,0 +1,5 @@
+# Keep LUT files and converter-generated maps byte-identical.
+*.cube binary
+*.vlt binary
+*.S5L binary
+MAP.TXT -text
